@@ -1,0 +1,13 @@
+{
+  "hook": "Do you say this?",
+  "wrong": "I like eat pizza.",
+  "right": "I like eating pizza.",
+  "rule": "After like, use -ing or to: like eating, like to eat.",
+  "rule_note": "Not: like eat",
+  "az": "like-dan sonra -ing və ya to gəlir: \"like eating\", \"like to eat\".",
+  "tr": "like'tan sonra -ing ya da to gelir: \"like eating\", \"like to eat\".",
+  "ru": "После like нужен -ing или to: \"like eating\", \"like to eat\".",
+  "cta_title": "Speak. Make mistakes. Learn.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

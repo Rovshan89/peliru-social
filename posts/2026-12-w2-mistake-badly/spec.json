@@ -1,0 +1,13 @@
+{
+  "hook": "Do you say this?",
+  "wrong": "She sings bad.",
+  "right": "She sings badly.",
+  "rule": "To say HOW you do something, add -ly: bad → badly.",
+  "rule_note": "But: good → well",
+  "az": "Necə etdiyini deyəndə -ly əlavə et: bad → badly. Amma: good → well.",
+  "tr": "Nasıl yaptığını söylerken -ly ekle: bad → badly. Ama: good → well.",
+  "ru": "Чтобы сказать «как», добавьте -ly: bad → badly. Но: good → well.",
+  "cta_title": "Speak. Make mistakes. Learn.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

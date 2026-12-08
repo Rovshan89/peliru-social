@@ -2,15 +2,14 @@
   "timezone": "Europe/Istanbul",
   "post_time": "20:43",
   "items": [
-    {"date": "2026-12-09", "type": "carousel", "folder": "posts/2026-12-w1-travel-phrases", "status": "pending",
-     "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
-    {"date": "2026-12-10", "type": "reel", "folder": "posts/2026-12-w1-mistake-dont-know", "status": "pending",
-     "youtube_title": "Common English mistake: \"I am not know\" → \"I don't know\" #shorts",
-     "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
-    {"date": "2026-12-11", "type": "carousel", "folder": "posts/2026-12-w1-food-phrases", "status": "pending",
-     "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
-    {"date": "2026-12-12", "type": "reel", "folder": "posts/2026-12-w1-mistake-want-to-travel", "status": "pending",
-     "youtube_title": "Common English mistake: \"I want to go to travel\" → \"I want to travel\" #shorts",
-     "instagram_media_id": null, "youtube_video_id": null, "posted_at": null}
+    {"date": "2026-12-09", "type": "carousel", "folder": "posts/2026-12-w1-travel-phrases", "status": "pending", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-10", "type": "reel", "folder": "posts/2026-12-w1-mistake-dont-know", "status": "pending", "youtube_title": "Common English mistake: \"I am not know\" → \"I don't know\" #shorts", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-11", "type": "carousel", "folder": "posts/2026-12-w1-food-phrases", "status": "pending", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-12", "type": "reel", "folder": "posts/2026-12-w1-mistake-want-to-travel", "status": "pending", "youtube_title": "Common English mistake: \"I want to go to travel\" → \"I want to travel\" #shorts", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-14", "type": "reel", "folder": "posts/2026-12-w2-mistake-like-eating", "status": "pending", "youtube_title": "Common English mistake: \"I like eat pizza\" → \"I like eating pizza\" #shorts", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-15", "type": "carousel", "folder": "posts/2026-12-w2-health-phrases", "status": "pending", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-16", "type": "reel", "folder": "posts/2026-12-w2-mistake-a-teacher", "status": "pending", "youtube_title": "Common English mistake: \"I am teacher\" → \"I am a teacher\" #shorts", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-17", "type": "carousel", "folder": "posts/2026-12-w2-shopping-phrases", "status": "pending", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null},
+    {"date": "2026-12-19", "type": "reel", "folder": "posts/2026-12-w2-mistake-badly", "status": "pending", "youtube_title": "Common English mistake: \"She sings bad\" → \"She sings badly\" #shorts", "instagram_media_id": null, "youtube_video_id": null, "posted_at": null}
   ]
 }

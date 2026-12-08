@@ -1,0 +1,13 @@
+{
+  "hook": "Do you say this?",
+  "wrong": "I am teacher.",
+  "right": "I am a teacher.",
+  "rule": "Use a / an before a job: a teacher, an engineer.",
+  "rule_note": "Not: I am teacher",
+  "az": "Peşədən əvvəl a / an deyirik: \"a teacher\", \"an engineer\".",
+  "tr": "Meslekten önce a / an kullanılır: \"a teacher\", \"an engineer\".",
+  "ru": "Перед профессией нужен a / an: \"a teacher\", \"an engineer\".",
+  "cta_title": "Speak. Make mistakes. Learn.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

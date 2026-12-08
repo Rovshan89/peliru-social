@@ -64,7 +64,7 @@ def card(canvas: Image.Image, box, radius=36, fill=WHITE, shadow=True, outline=N
 
 def wrap(draw: ImageDraw.ImageDraw, text: str, fnt, max_width: int) -> list[str]:
     lines, line = [], ""
-    for word in text.split():
+    for word in [w for w in text.split(" ") if w]:  # keep non-breaking spaces together
         trial = f"{line} {word}".strip()
         if draw.textlength(trial, font=fnt) <= max_width or not line:
             line = trial

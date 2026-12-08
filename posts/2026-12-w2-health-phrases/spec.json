@@ -1,0 +1,16 @@
+{
+  "kicker": "Health English",
+  "title": "5 phrases for when you catch a cold",
+  "subtitle": "With Azerbaijani, Turkish and Russian translations",
+  "items": [
+    {"expression": "catch a cold", "meaning": "become ill with a cold", "example": "I often catch a cold in winter.", "az": "soyuqlamaq", "tr": "üşütmek", "ru": "простужаться"},
+    {"expression": "sore throat", "meaning": "pain in your throat", "example": "I have a sore throat.", "az": "boğaz ağrısı", "tr": "boğaz ağrısı", "ru": "боль в горле"},
+    {"expression": "have a headache", "meaning": "have pain in your head", "example": "I have a headache today.", "az": "başı ağrımaq", "tr": "başı ağrımak", "ru": "болит голова"},
+    {"expression": "keep warm", "meaning": "stay at a comfortable warm temperature", "example": "I wear a thick coat to keep warm.", "az": "isti qalmaq", "tr": "sıcak kalmak", "ru": "сохранять тепло"},
+    {"expression": "feel better", "meaning": "feel healthier than before", "example": "I feel better after some rest.", "az": "özünü daha yaxşı hiss etmək", "tr": "kendini daha iyi hissetmek", "ru": "чувствовать себя лучше"}
+  ],
+  "cta_title": "Now say them out loud.",
+  "cta_text": "PELIRU is your AI speaking tutor. Tell it how you feel today, and get your mistakes explained in your own language.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

@@ -1,0 +1,16 @@
+{
+  "kicker": "Shopping English",
+  "title": "5 phrases for New Year shopping",
+  "subtitle": "With Azerbaijani, Turkish and Russian translations",
+  "items": [
+    {"expression": "look for", "meaning": "try to find something", "example": "I am looking for a jacket.", "az": "axtarmaq", "tr": "aramak", "ru": "искать"},
+    {"expression": "try on", "meaning": "put clothes on to check the size", "example": "Can I try on this shirt?", "az": "geyib yoxlamaq", "tr": "üzerinde denemek", "ru": "примерять"},
+    {"expression": "How much is it?", "meaning": "ask the price of one thing", "example": "How much is it? — It's ten dollars.", "az": "Bu neçəyədir?", "tr": "Bu ne kadar?", "ru": "Сколько это стоит?"},
+    {"expression": "pay by card", "meaning": "use a bank card to pay", "example": "Can I pay by card?", "az": "kartla ödəmək", "tr": "kartla ödemek", "ru": "платить картой"},
+    {"expression": "on sale", "meaning": "being sold at a lower price", "example": "These coats are on sale.", "az": "endirimdə", "tr": "indirimde", "ru": "со скидкой"}
+  ],
+  "cta_title": "Now say them out loud.",
+  "cta_text": "PELIRU is your AI speaking tutor. Practise asking for prices and sizes, and get your mistakes explained in your own language.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}
