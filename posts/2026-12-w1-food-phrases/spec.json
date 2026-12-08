@@ -1,0 +1,16 @@
+{
+  "kicker": "Food English",
+  "title": "5 phrases to talk about food",
+  "subtitle": "With Azerbaijani, Turkish and Russian translations",
+  "items": [
+    {"expression": "delicious", "meaning": "very good to eat", "example": "This soup is delicious.", "az": "çox dadlı", "tr": "çok lezzetli", "ru": "очень вкусный"},
+    {"expression": "spicy", "meaning": "having a hot taste from spices", "example": "I like spicy food.", "az": "acı", "tr": "acı", "ru": "острый"},
+    {"expression": "favourite dish", "meaning": "the food you like best", "example": "My favourite dish is plov.", "az": "ən sevdiyim yemək", "tr": "en sevdiğim yemek", "ru": "любимое блюдо"},
+    {"expression": "a cup of", "meaning": "an amount that fills a cup", "example": "I drink a cup of tea every morning.", "az": "bir fincan", "tr": "bir fincan", "ru": "чашка (чего-либо)"},
+    {"expression": "skip breakfast", "meaning": "not eat the morning meal", "example": "I never skip breakfast.", "az": "səhər yeməyini buraxmaq", "tr": "kahvaltıyı atlamak", "ru": "пропускать завтрак"}
+  ],
+  "cta_title": "Now say them out loud.",
+  "cta_text": "PELIRU is your AI speaking tutor. Tell it about your favourite dish, and get your mistakes explained in your own language.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

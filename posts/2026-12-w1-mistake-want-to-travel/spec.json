@@ -1,0 +1,13 @@
+{
+  "hook": "Do you say this?",
+  "wrong": "I want to go to travel.",
+  "right": "I want to travel.",
+  "rule": "After want to, use one verb: want to travel, want to go.",
+  "rule_note": "Not: want to go to travel",
+  "az": "want to-dan sonra bir fel gəlir: \"want to travel\" və ya \"want to go\".",
+  "tr": "want to'dan sonra tek fiil gelir: \"want to travel\" ya da \"want to go\".",
+  "ru": "После want to — один глагол: \"want to travel\" или \"want to go\".",
+  "cta_title": "Speak. Make mistakes. Learn.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

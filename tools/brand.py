@@ -111,6 +111,8 @@ def rich_line(draw, xy, parts, fnt_regular, fnt_bold, max_width):
             if word == "":
                 continue
             token = word + " "
+            if word[0] in ".,!?;:" and x > x0:
+                x -= draw.textlength(" ", font=f)  # no space before punctuation
             w = draw.textlength(token, font=f)
             if x + w - draw.textlength(" ", font=f) > x0 + max_width and x > x0:
                 x, y = x0, y + step
