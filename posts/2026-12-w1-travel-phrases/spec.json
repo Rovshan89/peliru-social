@@ -1,0 +1,51 @@
+{
+  "kicker": "Travel English",
+  "title": "5 phrases for your first trip abroad",
+  "items": [
+    {
+      "expression": "go abroad",
+      "meaning": "travel to another country",
+      "example": "I want to go abroad next summer.",
+      "az": "xaricə getmək",
+      "tr": "yurt dışına gitmek",
+      "ru": "поехать за границу"
+    },
+    {
+      "expression": "book a ticket",
+      "meaning": "reserve a ticket before travelling",
+      "example": "I booked a ticket online.",
+      "az": "bilet sifariş etmək",
+      "tr": "bilet ayırtmak",
+      "ru": "забронировать билет"
+    },
+    {
+      "expression": "pack a suitcase",
+      "meaning": "put things in a suitcase for a trip",
+      "example": "I pack my suitcase the night before.",
+      "az": "çamadan yığmaq",
+      "tr": "bavul hazırlamak",
+      "ru": "собрать чемодан"
+    },
+    {
+      "expression": "check in",
+      "meaning": "register for a flight before boarding",
+      "example": "We checked in two hours before the flight.",
+      "az": "qeydiyyatdan keçmək",
+      "tr": "uçuş için kayıt yaptırmak",
+      "ru": "зарегистрироваться на рейс"
+    },
+    {
+      "expression": "boarding pass",
+      "meaning": "the document you need to get on the plane",
+      "example": "Can I see your boarding pass?",
+      "az": "minik talonu",
+      "tr": "biniş kartı",
+      "ru": "посадочный талон"
+    }
+  ],
+  "cta_title": "Now say them out loud.",
+  "cta_text": "PELIRU is your AI speaking tutor. Talk about your trip, and get your mistakes explained in your own language.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play",
+  "subtitle": "With Azerbaijani, Turkish and Russian translations"
+}

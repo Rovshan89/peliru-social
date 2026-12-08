@@ -1,0 +1,13 @@
+{
+  "hook": "Do you say this?",
+  "wrong": "I am not know.",
+  "right": "I don't know.",
+  "rule": "With know, like, want, have... use don't / doesn't.",
+  "rule_note": "Not: am not / is not",
+  "az": "know, like, want ilə \"am not\" yox, \"don't\" deyirik.",
+  "tr": "know, like, want ile \"am not\" değil, \"don't\" kullanılır.",
+  "ru": "С know, like, want говорим \"don't\", а не \"am not\".",
+  "cta_title": "Speak. Make mistakes. Learn.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

@@ -1,0 +1,5 @@
+*.part.mp4
+.concat.txt
+.scene*.mp4
+.joined.mp4
+__pycache__/
