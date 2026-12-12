@@ -95,6 +95,12 @@ Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
    - Sat reel (voice): C. one speaking helper (when and how to use it, 2 short examples).
    - Every post ends with the PELIRU line; captions follow the brief (hook, problem, PELIRU, CTA).
    - Lean towards what performed best last week (saves and shares first).
+   - **Rovshan's own videos (from the week of 21 Dec): 2 per week**, in the Mon and Sat reel slots
+     (they replace the voice reels those weeks). He sends them in a chat beforehand; that chat edits them
+     (PELIRU badge, word-timed subtitles, PELIRU end card, levelled sound; never his face/voice source
+     files in the repo), saves them as post folders and adds them to `backlog` with `"source": "rovshan"`.
+     The producer schedules the oldest two `rovshan` items into Mon and Sat. If fewer than two are ready,
+     fill the gap with the usual reel and tell Rovshan which slot is waiting for his video.
 3. Make each post (spec + caption → render → look at the output: stills, slides). Fix anything that
    looks wrong (text overflow, spacing, highlights).
 4. Add the items to `posts/queue.json` with `status: "pending"`. Commit + push.
