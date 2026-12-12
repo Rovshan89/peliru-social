@@ -43,9 +43,9 @@
     {
       "date": "2026-12-14",
       "type": "reel",
-      "folder": "posts/2026-12-w2-mistake-like-eating",
+      "folder": "posts/2026-12-w2-fillers",
       "status": "approved",
-      "youtube_title": "Common English mistake: \"I like eat\" → \"I like eating\" #shorts",
+      "youtube_title": "Stuck when you speak English? Use fillers: Well… Let me think… #shorts",
       "instagram_media_id": null,
       "youtube_video_id": null,
       "posted_at": null
@@ -89,6 +89,16 @@
     }
   ],
   "backlog": [
+    {
+      "date": null,
+      "type": "reel",
+      "folder": "posts/2026-12-w2-mistake-like-eating",
+      "status": null,
+      "youtube_title": "Common English mistake: \"I like eat\" → \"I like eating\" #shorts",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
     {
       "type": "reel",
       "folder": "posts/2026-12-w2-mistake-badly",
