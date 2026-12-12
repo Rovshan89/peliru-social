@@ -45,6 +45,9 @@ every post says "Coming soon on Google Play" until Rovshan says the app is publi
   (poll ~every 30 s, max 5 min), then render: card length follows the voice. If no voice files come
   (no OPENAI_API_KEY secret yet, or the Action failed), render silent and tell Rovshan.
 - `python3 tools/reel_mistake.py posts/<id>/spec.json [--stills]` → `reel.mp4` (1080x1920, 15 s) + `cover.jpg`.
+  Background music is added by default (`brand/music/ukulele-marimba-15s.m4a`, Rovshan's pick);
+  `"music": false` in the spec makes it silent, `"music": "brand/music/<file>"` uses another track.
+  New music beds without credits: `python3 tools/music_beds.py` (synthesised, no copyright issues).
   Use `--stills` first and LOOK at the frames before the full render.
 - Each post folder: `spec.json`, `caption.txt`, the media. Folder name: `YYYY-MM-wN-<slug>`.
 - Captions: hook line, the content, one question to drive comments, the PELIRU line, 8 hashtags

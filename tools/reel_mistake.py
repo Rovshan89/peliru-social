@@ -253,9 +253,20 @@ def main(spec_path, stills=False):
                     "-c", "copy", str(joined)], check=True)
     total = sum(s for _, s in SCENES)
     final_tmp = folder / "reel.part.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-f", "lavfi",
-                    "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-t", str(total),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "64k",
+    # Background music: brand/music/ukulele-marimba-15s.m4a by default.
+    # spec "music": false → silent; "music": "brand/music/<file>" → another track (looped if short).
+    music = json.loads(spec_file.read_text(encoding="utf-8")).get("music", "brand/music/ukulele-marimba-15s.m4a")
+    repo = Path(__file__).resolve().parent.parent
+    music_path = (repo / music) if music else None
+    if music_path and music_path.exists():
+        audio_in = ["-stream_loop", "-1", "-i", str(music_path)]
+        af = ["-af", f"atrim=0:{total},loudnorm=I=-17:TP=-1.5:LRA=11,afade=t=out:st={total - 1.2}:d=1.2",
+              "-ar", "44100", "-b:a", "160k"]
+    else:
+        audio_in = ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+        af = ["-b:a", "64k"]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), *audio_in, "-t", str(total),
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", *af,
                     "-movflags", "+faststart", str(final_tmp)], check=True)
     os.replace(final_tmp, folder / "reel.mp4")
     # cover image for the feed grid
