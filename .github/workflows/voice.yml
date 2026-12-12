@@ -1,7 +1,7 @@
 name: Voice-overs
 
 # Makes reel voice-over MP3s (tools/voice.py) when a post spec changes, and commits them.
-# Needs the repository secret OPENAI_API_KEY (Settings → Secrets and variables → Actions).
+# Needs the repository secret ELEVENLABS_API_KEY and/or OPENAI_API_KEY (Settings → Secrets and variables → Actions).
 on:
   push:
     branches: [main]
@@ -26,6 +26,7 @@ jobs:
       - name: Make missing voice lines
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python tools/voice.py
       - name: Commit voice files
         run: |

@@ -1,8 +1,11 @@
-"""Make voice-over MP3s for reels with OpenAI text-to-speech. Runs in the GitHub Action
-(.github/workflows/voice.yml), which holds the OPENAI_API_KEY secret. Never run with a key in chat.
+"""Make voice-over MP3s for reels with ElevenLabs or OpenAI text-to-speech. Runs in the GitHub Action
+(.github/workflows/voice.yml), which holds the API keys as secrets. Never run with a key in chat.
 
-For every posts/*/spec.json that has "voice" (a voice name) and cards with "say":
-  voice/card-NN.mp3 for each card, voice/cta.mp3 for "cta_say".
+For every posts/*/spec.json that has "voice":
+  voice/card-NN.mp3 for each card with "say", voice/cta.mp3 for "cta_say",
+  voice/narration.mp3 for "narration" (one long take, e.g. for tools/reel_talking.py).
+"voice_provider": "elevenlabs" → "voice" is an ElevenLabs voice id (default model eleven_multilingual_v2);
+otherwise OpenAI ("voice": nova, coral, sage…).
 A line is (re)made only when its text, voice or style changed (tracked in voice/manifest.json),
 so re-running costs nothing.
 """
@@ -17,6 +20,17 @@ ROOT = Path(__file__).resolve().parent.parent
 MODEL = "gpt-4o-mini-tts"
 STYLE = ("Warm, friendly English teacher. Speak clearly and a little slower than normal, "
          "with natural pauses, for beginner learners (A1-A2). Encouraging, never dramatic.")
+
+
+def tts_elevenlabs(text: str, voice_id: str, model: str) -> bytes:
+    body = json.dumps({"text": text, "model_id": model,
+                       "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128",
+                                 data=body, method="POST",
+                                 headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"],
+                                          "Content-Type": "application/json", "Accept": "audio/mpeg"})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return r.read()
 
 
 def tts(text: str, voice: str, style: str) -> bytes:
@@ -35,6 +49,8 @@ def lines_of(spec):
             yield f"card-{i + 1:02d}", c["say"]
     if spec.get("cta_say"):
         yield "cta", spec["cta_say"]
+    if spec.get("narration"):
+        yield "narration", spec["narration"]
 
 
 def main():
@@ -44,19 +60,26 @@ def main():
         voice = spec.get("voice")
         if not voice:
             continue
-        style = spec.get("voice_style", STYLE)
+        provider = spec.get("voice_provider", "openai")
+        if provider == "elevenlabs" and not os.environ.get("ELEVENLABS_API_KEY"):
+            print(f"skip {spec_file.parent.name}: ELEVENLABS_API_KEY secret is not set")
+            continue
+        if provider != "elevenlabs" and not os.environ.get("OPENAI_API_KEY"):
+            print(f"skip {spec_file.parent.name}: OPENAI_API_KEY secret is not set")
+            continue
+        style = spec.get("voice_style", STYLE) if provider != "elevenlabs" else spec.get("voice_model", "eleven_multilingual_v2")
         out = spec_file.parent / "voice"
         manifest_file = out / "manifest.json"
         manifest = json.loads(manifest_file.read_text()) if manifest_file.exists() else {}
         wanted = {}
         for name, text in lines_of(spec):
-            key = hashlib.sha1(f"{MODEL}|{voice}|{style}|{text}".encode()).hexdigest()
+            key = hashlib.sha1(f"{provider}|{MODEL}|{voice}|{style}|{text}".encode()).hexdigest()
             wanted[name] = key
             mp3 = out / f"{name}.mp3"
             if manifest.get(name) == key and mp3.exists():
                 continue
             out.mkdir(exist_ok=True)
-            mp3.write_bytes(tts(text, voice, style))
+            mp3.write_bytes(tts_elevenlabs(text, voice, style) if provider == "elevenlabs" else tts(text, voice, style))
             manifest[name] = key
             made += 1
             print("made", mp3.relative_to(ROOT))
@@ -70,8 +93,5 @@ def main():
 
 
 if __name__ == "__main__":
-    if not os.environ.get("OPENAI_API_KEY"):
-        # Not an error: the secret is simply not added yet; reels are rendered silent meanwhile.
-        print("OPENAI_API_KEY secret is not set yet; no voice lines made")
-        sys.exit(0)
+    # A missing secret is not an error: those posts are skipped and rendered silent meanwhile.
     main()

@@ -1,5 +1,12 @@
 # Voice-overs for reels
 
+**ElevenLabs (preferred, Rovshan's choice):** add the repository secret `ELEVENLABS_API_KEY`
+(ElevenLabs → Profile → API keys; give it Text to Speech access only). In a spec set
+`"voice_provider": "elevenlabs"` and `"voice": "<voice id>"` (ElevenLabs → Voices → ⋯ → Copy voice ID).
+For a talking-PELIRU reel (`tools/reel_talking.py`) write the whole script as `"narration"` and set
+`"audio": "voice/narration.mp3"`: PELIRU's mouth follows the ElevenLabs voice.
+
+
 Reels made with `tools/reel_message.py` can speak. Each card's `"say"` line (and `"cta_say"`) becomes an
 MP3 made by OpenAI text-to-speech in a GitHub Action, so no key is ever needed on a laptop or in a chat.
 
