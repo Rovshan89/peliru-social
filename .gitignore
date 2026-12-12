@@ -3,3 +3,6 @@
 .scene*.mp4
 .joined.mp4
 __pycache__/
+
+# Rovshan's original videos show his face: never in this public repo
+posts/*/source.*
