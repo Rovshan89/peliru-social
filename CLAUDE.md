@@ -9,7 +9,7 @@ every post says "Coming soon on Google Play" until Rovshan says the app is publi
 1. **Nothing is posted without approval.** Only queue items with `"status": "approved"` are posted.
    Rovshan approves a whole week at once. When he approves (in any chat), set those items to
    `approved`, commit and push.
-2. **Comments and DMs: report only.** Never reply, like, hide or delete anything. Read them and report
+2. **Comments: report only** (DMs can't be read). Never reply, like, hide or delete anything. Read them and report
    to Rovshan.
 3. **Never delete a post** unless Rovshan asks in the chat.
 4. Mistake reels use real learner mistakes only as **patterns**: rewrite them as a short generic
@@ -69,9 +69,10 @@ Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
      `privacy_status: "public"`, tags from the hashtags (without #), `category_id: "27"` (Education).
    - Write the returned ids, `posted_at`, `status: "posted"` to the queue; commit + push.
    - If an action fails: retry once; still failing → `status: "failed"` + `error`, tell Rovshan.
-4. Comments + DMs report: Windsor `get_data` instagram fields `media_id, comment_id, comment_text,
-   comment_username, comment_timestamp` (last 3 days) and `conversation_id, message_from_username,
-   message_text, message_timestamp`; YouTube comments similarly (call `get_fields` youtube first).
+4. Comments report: Windsor `get_data` instagram fields `media_id, comment_id, comment_text,
+   comment_username, comment_timestamp` (last 3 days); YouTube comments similarly (call `get_fields`
+   youtube first). **Direct messages cannot be read** (Instagram refuses Windsor's DM access, checked
+   12 Dec): don't try; remind Rovshan once a week to check DMs in the app.
    Report only NEW items since the last report (keep `posts/last_report.json` with the newest
    timestamps). Group: questions, praise, problems/complaints, spam. Quote short texts. No replies.
 5. End with one short message to Rovshan: what was posted (links via `media_permalink`), and the report.
