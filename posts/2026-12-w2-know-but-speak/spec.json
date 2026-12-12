@@ -1,0 +1,13 @@
+{
+  "kicker": "Why PELIRU",
+  "slides": [
+    {"text": "You've studied English for **years.**", "sub": "But you still struggle to speak?", "mood": "confused"},
+    {"text": "You know the grammar. You know the words.", "sub": "But something is missing."},
+    {"text": "**Speaking practice.**", "sub": "Knowledge alone isn't enough. Speaking grows when you use it.", "style": "teal"},
+    {"text": "Speak. Understand your **mistakes.** Practise what you need.", "sub": "That's how speaking grows.", "mood": "happy"}
+  ],
+  "cta_title": "Don't just know English. Use it.",
+  "cta_text": "PELIRU is your AI speaking companion. Talk in English, then get your mistakes explained in your own language.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

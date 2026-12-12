@@ -43,9 +43,9 @@
     {
       "date": "2026-12-14",
       "type": "reel",
-      "folder": "posts/2026-12-w2-mistake-like-eating",
+      "folder": "posts/2026-12-w2-speaking-like-driving",
       "status": "pending",
-      "youtube_title": "Common English mistake: \"I like eat pizza\" → \"I like eating pizza\" #shorts",
+      "youtube_title": "Can you learn to speak English from a book? #shorts",
       "instagram_media_id": null,
       "youtube_video_id": null,
       "posted_at": null
@@ -72,7 +72,7 @@
     {
       "date": "2026-12-17",
       "type": "carousel",
-      "folder": "posts/2026-12-w2-shopping-phrases",
+      "folder": "posts/2026-12-w2-know-but-speak",
       "status": "pending",
       "instagram_media_id": null,
       "youtube_video_id": null,
@@ -88,5 +88,17 @@
       "youtube_video_id": null,
       "posted_at": null
     }
-  ]
+  ],
+  "backlog": [
+    {
+      "type": "reel",
+      "folder": "posts/2026-12-w2-mistake-like-eating",
+      "youtube_title": "Common English mistake: \"I like eat pizza\" → \"I like eating pizza\" #shorts"
+    },
+    {
+      "type": "carousel",
+      "folder": "posts/2026-12-w2-shopping-phrases"
+    }
+  ],
+  "backlog_note": "Ready posts not scheduled yet. The weekly producer may schedule them instead of making new ones."
 }

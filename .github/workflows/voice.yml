@@ -1,0 +1,38 @@
+name: Voice-overs
+
+# Makes reel voice-over MP3s (tools/voice.py) when a post spec changes, and commits them.
+# Needs the repository secret OPENAI_API_KEY (Settings → Secrets and variables → Actions).
+on:
+  push:
+    branches: [main]
+    paths: ["posts/**/spec.json", "tools/voice.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voice
+  cancel-in-progress: false
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Make missing voice lines
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python tools/voice.py
+      - name: Commit voice files
+        run: |
+          git config user.name "peliru-voice-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add posts/*/voice || true
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Voice-overs for $(git diff --cached --name-only | cut -d/ -f2 | sort -u | tr '\n' ' ')"
+          git pull --rebase origin main
+          git push origin HEAD:main

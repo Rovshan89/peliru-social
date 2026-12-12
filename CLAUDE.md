@@ -16,7 +16,11 @@ every post says "Coming soon on Google Play" until Rovshan says the app is publi
    sentence. Never copy a learner's sentence if it says anything personal, never mention testers,
    names or accounts.
 5. English is the main language. Translations: Azerbaijani, Turkish, Russian (short and simple).
-6. Keep secrets out of this repo. It is public: only post images, videos, captions and tools.
+6. **Follow `docs/strategy.md`** (Rovshan's strategy brief): three content types (A. Why PELIRU,
+   B. Common mistakes, C. Speaking helpers), one message per post, and its guardrails: only live
+   features (no warm-up / My words / 360 expressions until released), no promises of results,
+   never imply the AI replaces teachers, no real learner transcripts.
+7. Keep secrets out of this repo. It is public: only post images, videos, captions and tools.
 
 ## Connections
 - Windsor.ai for Social Media connector. Instagram account id `17841480255475907` (peliruapp).
@@ -30,14 +34,23 @@ every post says "Coming soon on Google Play" until Rovshan says the app is publi
   (original_sentence, language_area, target_language, error_type), last 30 days, read-only.
 
 ## Tools (Python 3 + Pillow + ffmpeg, Inter fonts)
-- `python3 tools/carousel.py posts/<id>/spec.json` → `slide-01.jpg …` (1080x1350). Spec format in the file.
+- `python3 tools/carousel.py posts/<id>/spec.json` → phrase carousel `slide-01.jpg …` (1080x1350):
+  5 phrases with meaning, example, AZ/TR/RU. Use it for vocabulary sets AND speaking helpers
+  (type C: "Actually", "Let me think…", "Could you say that again?").
+- `python3 tools/carousel_message.py posts/<id>/spec.json` → statement carousel for type A
+  (big one-idea slides, `**word**` highlight, optional mascot, PELIRU slide at the end).
+- `python3 tools/reel_message.py posts/<id>/spec.json [--stills]` → text-card reel for types A and C,
+  **with voice-over**: `"voice": "nova"` + a `"say"` line per card + `"cta_say"`. Push the spec first;
+  the GitHub Action "Voice-overs" makes `voice/*.mp3` (see VOICE.md). Pull until the files are there
+  (poll ~every 30 s, max 5 min), then render: card length follows the voice. If no voice files come
+  (no OPENAI_API_KEY secret yet, or the Action failed), render silent and tell Rovshan.
 - `python3 tools/reel_mistake.py posts/<id>/spec.json [--stills]` → `reel.mp4` (1080x1920, 15 s) + `cover.jpg`.
   Use `--stills` first and LOOK at the frames before the full render.
 - Each post folder: `spec.json`, `caption.txt`, the media. Folder name: `YYYY-MM-wN-<slug>`.
 - Captions: hook line, the content, one question to drive comments, the PELIRU line, 8 hashtags
   (mix: #learnenglish #speakenglish + topic tags + #ingilisdili #ingilizce #английскийязык).
 
-## Queue: `posts/queue.json`
+## Queue: `posts/queue.json` (+ `backlog`: ready posts not scheduled yet; use them before making new ones)
 Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
 (`pending` → `approved` → `posted`, or `failed` with `error`), `youtube_title` for reels,
 `instagram_media_id`, `youtube_video_id`, `posted_at`.
@@ -68,12 +81,16 @@ Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
 1. `git pull`. Stats for the last 7 days: Windsor instagram `media_id, media_caption, media_reach,
    media_views, media_saved, media_shares, media_total_comments_count` + `followers_count`; YouTube
    views. Note what worked best (saves and shares matter most).
-2. Plan next week (Mon–Sun): Mon reel, Tue carousel, Wed reel, Thu carousel, Sat reel.
-   - Carousels: 5 phrases from one topic/session in `vocab_expressions` not used before (check
-     existing post folders). Pick everyday, useful ones.
-   - Reels: one common mistake each, from frequent `session_errors` patterns (rule 4). Check the
-     English rule is correct and simple. Translations of the rule in AZ/TR/RU.
-   - Lean towards what performed best last week.
+2. Plan next week (Mon–Sun) by `docs/strategy.md`:
+   - Mon reel (voice): A. Why PELIRU, one theme from the message library (not used in the last 4 weeks).
+   - Tue carousel: C. Speaking helpers, 5 phrases on one function (keep talking, react, agree,
+     ask again…) with a mini example and AZ/TR/RU.
+   - Wed reel: B. Common mistake from frequent `session_errors` patterns (rule 4). Check the English
+     rule is correct and simple. Translations of the rule in AZ/TR/RU.
+   - Thu carousel: A. Why PELIRU statement carousel, or a vocabulary set from `vocab_expressions`.
+   - Sat reel (voice): C. one speaking helper (when and how to use it, 2 short examples).
+   - Every post ends with the PELIRU line; captions follow the brief (hook, problem, PELIRU, CTA).
+   - Lean towards what performed best last week (saves and shares first).
 3. Make each post (spec + caption → render → look at the output: stills, slides). Fix anything that
    looks wrong (text overflow, spacing, highlights).
 4. Add the items to `posts/queue.json` with `status: "pending"`. Commit + push.

@@ -1,0 +1,14 @@
+{
+  "kicker": "Why PELIRU",
+  "voice": "nova",
+  "cards": [
+    {"text": "Can you learn to **drive** by reading a book?", "mood": "thinking", "say": "Can you learn to drive by reading a book?"},
+    {"text": "No. You learn to drive by **driving.**", "style": "teal", "say": "No. You learn to drive by driving."},
+    {"text": "Speaking English is the **same.**", "sub": "It's not something you only learn. It grows when you practise.", "say": "Speaking English is the same. It's not something you only learn. It grows when you practise."},
+    {"text": "So you need to **speak.** A lot.", "sub": "Even with mistakes. Especially with mistakes.", "mood": "speaking", "say": "So you need to speak. A lot. Even with mistakes. Especially with mistakes."}
+  ],
+  "cta_title": "Don't just know English. Use it.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play",
+  "cta_say": "PELIRU gives you that practice. Coming soon on Google Play."
+}
