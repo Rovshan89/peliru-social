@@ -1,0 +1,17 @@
+{
+  "kicker": "Grammar for speaking",
+  "title": "IN, ON or AT?",
+  "subtitle": "From big to small: in → on → at. For time and for places.",
+  "items": [
+    {"expression": "in + year, month", "meaning": "long times: years, months, centuries", "example": "I started school in September.", "highlight": "in September", "az": "sentyabrda, 2022-ci ildə", "tr": "eylülde, 2022'de", "ru": "в сентябре, в 2022 году"},
+    {"expression": "in + country, city", "meaning": "big places", "example": "My sister lives in Istanbul.", "highlight": "in Istanbul", "az": "İstanbulda, Rusiyada", "tr": "İstanbul'da, Rusya'da", "ru": "в Стамбуле, в России"},
+    {"expression": "on + day, date", "meaning": "one day", "example": "See you on Monday!", "highlight": "on Monday", "az": "bazar ertəsi, 12 dekabrda", "tr": "pazartesi, 12 aralıkta", "ru": "в понедельник, 12 декабря"},
+    {"expression": "on + street", "meaning": "a street or an avenue", "example": "The café is on Nizami Street.", "highlight": "on Nizami Street", "az": "Nizami küçəsində", "tr": "Nizami Caddesi'nde", "ru": "на улице Низами"},
+    {"expression": "at + time", "meaning": "a time on the clock", "example": "The film starts at 8 p.m.", "highlight": "at 8 p.m.", "az": "saat 8-də", "tr": "saat 8'de", "ru": "в 8 вечера"},
+    {"expression": "at + exact place", "meaning": "one point: home, work, a stop", "example": "Sorry, I'm at work now.", "highlight": "at work", "az": "evdə, işdə", "tr": "evde, işte", "ru": "дома, на работе"}
+  ],
+  "cta_title": "Now say them out loud.",
+  "cta_text": "PELIRU is your AI speaking companion. Talk about your day, and get your mistakes explained in your own language.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

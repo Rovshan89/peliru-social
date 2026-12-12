@@ -8,7 +8,8 @@ Spec:
   "kicker": "Travel English",
   "title": "5 phrases for your first trip abroad",
   "items": [{"expression": "...", "meaning": "...", "example": "...",
-             "az": "...", "tr": "...", "ru": "..."}],
+             "az": "...", "tr": "...", "ru": "...",
+             "highlight": "optional: the words to highlight in the example, if not the expression"}],
   "cta_title": "Now say them out loud.",
   "cta_text": "...",
   "cta_button": "Practise speaking with PELIRU",
@@ -92,13 +93,13 @@ def phrase_body(im, item, y):
     y += 44
     ex_font, ex_bold = font("Medium", 46), font("Bold", 46)
     scratch = ImageDraw.Draw(Image.new("RGB", (W, 400)))
-    ex_bottom = rich_line(scratch, (0, 0), highlight_parts(item["example"], item["expression"]),
+    ex_bottom = rich_line(scratch, (0, 0), highlight_parts(item["example"], item.get("highlight", item["expression"])),
                           ex_font, ex_bold, W - 2 * PAD - 88)
     card_h = 84 + ex_bottom + 26
     card(im, (PAD, y, W - PAD, y + card_h))
     d = ImageDraw.Draw(im)
     d.text((PAD + 44, y + 32), "EXAMPLE", font=font("Bold", 26), fill=MUTED)
-    rich_line(d, (PAD + 44, y + 80), highlight_parts(item["example"], item["expression"]),
+    rich_line(d, (PAD + 44, y + 80), highlight_parts(item["example"], item.get("highlight", item["expression"])),
               ex_font, ex_bold, W - 2 * PAD - 88)
     # translations
     y += card_h + 36

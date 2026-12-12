@@ -1,0 +1,12 @@
+{
+  "kicker": "Why PELIRU",
+  "slides": [
+    {"text": "There are **many** ways to learn English.", "sub": "Books, courses, apps, videos, word lists…", "mood": "thinking"},
+    {"text": "But without **practice**, they don't really work.", "sub": "Knowing is not the same as using."},
+    {"text": "Speaking grows when you **use** it.", "sub": "Like swimming. Like driving. Every day a little.", "style": "teal"}
+  ],
+  "cta_title": "Learn English by using English.",
+  "cta_text": "PELIRU is your AI speaking companion. Practise real conversations, then learn from your own mistakes.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

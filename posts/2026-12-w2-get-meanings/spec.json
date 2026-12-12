@@ -1,0 +1,83 @@
+{
+  "kicker": "Speaking helpers",
+  "title": "8 ways to use GET",
+  "subtitle": "One small verb, many meanings. With Azerbaijani, Turkish and Russian.",
+  "items": [
+    {
+      "expression": "get = buy",
+      "meaning": "pay money for something",
+      "example": "I got this watch last week.",
+      "highlight": "got",
+      "az": "almaq (satın almaq)",
+      "tr": "satın almak",
+      "ru": "купить"
+    },
+    {
+      "expression": "get = take",
+      "meaning": "travel by taxi, bus, train…",
+      "example": "Let's get a taxi.",
+      "highlight": "get a taxi",
+      "az": "taksi tutmaq",
+      "tr": "taksiye binmek",
+      "ru": "взять такси"
+    },
+    {
+      "expression": "get = arrive",
+      "meaning": "reach a place",
+      "example": "I get home at six.",
+      "highlight": "get home",
+      "az": "evə çatmaq",
+      "tr": "eve varmak",
+      "ru": "добраться домой"
+    },
+    {
+      "expression": "get = receive",
+      "meaning": "someone gives or sends it to you",
+      "example": "I didn't get your message.",
+      "highlight": "get",
+      "az": "almaq (qəbul etmək)",
+      "tr": "almak",
+      "ru": "получить"
+    },
+    {
+      "expression": "get = become",
+      "meaning": "change to a new state",
+      "example": "It gets cold in the evening.",
+      "highlight": "gets cold",
+      "az": "olmaq",
+      "tr": "olmak",
+      "ru": "становиться"
+    },
+    {
+      "expression": "get = find",
+      "meaning": "find and start something",
+      "example": "I want to get a new job.",
+      "highlight": "get a new job",
+      "az": "tapmaq",
+      "tr": "bulmak",
+      "ru": "найти"
+    },
+    {
+      "expression": "get = have (pain)",
+      "meaning": "start to have an illness or pain",
+      "example": "She often gets headaches.",
+      "highlight": "gets headaches",
+      "az": "başı ağrımaq",
+      "tr": "baş ağrısı çekmek",
+      "ru": "у неё болит голова"
+    },
+    {
+      "expression": "get = understand",
+      "meaning": "understand a joke or an idea",
+      "example": "Sorry, I don't get it.",
+      "highlight": "get it",
+      "az": "başa düşmək",
+      "tr": "anlamak",
+      "ru": "понять"
+    }
+  ],
+  "cta_title": "Now use GET when you speak.",
+  "cta_text": "PELIRU is your AI speaking companion. Talk in English, then get your mistakes explained in your own language.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

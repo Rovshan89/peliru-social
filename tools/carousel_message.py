@@ -34,7 +34,11 @@ def parse_marked(text):
     """'**Speaking** practice' -> [('Speaking', True), ('practice', False)] word by word."""
     words, hl = [], False
     for part in text.split("**"):
-        for w in part.split():
+        for i, w in enumerate(part.split()):
+            # "**practice**, they" → keep the comma on "practice" (no space before it)
+            if i == 0 and words and not part[:1].isspace() and not w[0].isalnum():
+                words[-1] = (words[-1][0] + w, words[-1][1])
+                continue
             words.append((w, hl))
         hl = not hl
     return words

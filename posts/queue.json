@@ -53,7 +53,7 @@
     {
       "date": "2026-12-15",
       "type": "carousel",
-      "folder": "posts/2026-12-w2-health-phrases",
+      "folder": "posts/2026-12-w2-get-meanings",
       "status": "pending",
       "instagram_media_id": null,
       "youtube_video_id": null,
@@ -91,6 +91,14 @@
   ],
   "backlog": [
     {
+      "type": "carousel",
+      "folder": "posts/2026-12-w3-practice-works"
+    },
+    {
+      "type": "carousel",
+      "folder": "posts/2026-12-w2-in-on-at"
+    },
+    {
       "type": "reel",
       "folder": "posts/2026-12-w2-mistake-like-eating",
       "youtube_title": "Common English mistake: \"I like eat pizza\" → \"I like eating pizza\" #shorts"
@@ -98,6 +106,10 @@
     {
       "type": "carousel",
       "folder": "posts/2026-12-w2-shopping-phrases"
+    },
+    {
+      "type": "carousel",
+      "folder": "posts/2026-12-w2-health-phrases"
     }
   ],
   "backlog_note": "Ready posts not scheduled yet. The weekly producer may schedule them instead of making new ones."
