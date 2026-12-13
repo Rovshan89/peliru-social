@@ -86,20 +86,20 @@
       "instagram_media_id": null,
       "youtube_video_id": null,
       "posted_at": null
-    }
-  ],
-  "backlog": [
+    },
     {
-      "date": null,
+      "date": "2026-12-21",
       "type": "reel",
       "folder": "posts/2026-12-w4-learn-by-doing",
-      "status": null,
+      "status": "pending",
       "source": "rovshan",
       "youtube_title": "Can you learn to swim by reading books? Learn English by speaking #shorts",
       "instagram_media_id": null,
       "youtube_video_id": null,
       "posted_at": null
-    },
+    }
+  ],
+  "backlog": [
     {
       "date": null,
       "type": "reel",
