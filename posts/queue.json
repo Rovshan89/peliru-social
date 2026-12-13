@@ -99,6 +99,45 @@
       "posted_at": null
     },
     {
+      "date": "2026-12-22",
+      "type": "carousel",
+      "folder": "posts/2026-12-w4-ask-again",
+      "status": "pending",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
+    {
+      "date": "2026-12-23",
+      "type": "reel",
+      "folder": "posts/2026-12-w2-mistake-like-eating",
+      "status": "pending",
+      "youtube_title": "Common English mistake: \"I like eat\" → \"I like eating\" #shorts",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
+    {
+      "date": "2026-12-24",
+      "type": "carousel",
+      "folder": "posts/2026-12-w2-shopping-phrases",
+      "status": "pending",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
+    {
+      "date": "2026-12-26",
+      "type": "reel",
+      "folder": "posts/2026-12-w4-actually",
+      "status": "pending",
+      "youtube_title": "How to use \"Actually\" in English: correct someone politely #shorts",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null,
+      "note": "Slot for Rovshan's 2nd video of the week; voice reel fills it until he sends one."
+    },
+    {
       "date": "2026-12-28",
       "type": "reel",
       "folder": "posts/2026-12-w4-four-ways",
@@ -113,16 +152,6 @@
   ],
   "backlog": [
     {
-      "date": null,
-      "type": "reel",
-      "folder": "posts/2026-12-w2-mistake-like-eating",
-      "status": null,
-      "youtube_title": "Common English mistake: \"I like eat\" → \"I like eating\" #shorts",
-      "instagram_media_id": null,
-      "youtube_video_id": null,
-      "posted_at": null
-    },
-    {
       "type": "reel",
       "folder": "posts/2026-12-w2-mistake-badly",
       "youtube_title": "Common English mistake: \"She sings bad\" → \"She sings badly\" #shorts"
@@ -130,10 +159,6 @@
     {
       "type": "carousel",
       "folder": "posts/2026-12-w3-practice-works"
-    },
-    {
-      "type": "carousel",
-      "folder": "posts/2026-12-w2-shopping-phrases"
     },
     {
       "type": "carousel",

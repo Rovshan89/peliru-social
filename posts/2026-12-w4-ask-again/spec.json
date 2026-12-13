@@ -1,0 +1,52 @@
+{
+  "kicker": "Speaking helpers",
+  "title": "Didn't understand? Ask again!",
+  "subtitle": "5 useful phrases, with Azerbaijani, Turkish and Russian translations",
+  "items": [
+    {
+      "expression": "Sorry, could you say that again?",
+      "meaning": "ask someone to repeat",
+      "example": "The bus is at 7:15. — Sorry, could you say that again?",
+      "az": "Bağışlayın, bir də deyə bilərsiniz?",
+      "tr": "Pardon, tekrar söyler misiniz?",
+      "ru": "Извините, можете повторить?"
+    },
+    {
+      "expression": "Sorry, I didn't catch that.",
+      "meaning": "you didn't hear or understand",
+      "example": "Sorry, I didn't catch that. What's your name?",
+      "az": "Bağışlayın, eşidə bilmədim.",
+      "tr": "Pardon, anlayamadım.",
+      "ru": "Простите, я не расслышал."
+    },
+    {
+      "expression": "Could you speak more slowly?",
+      "meaning": "ask someone to speak slower",
+      "example": "Could you speak more slowly, please?",
+      "az": "Bir az yavaş danışa bilərsiniz?",
+      "tr": "Daha yavaş konuşabilir misiniz?",
+      "ru": "Можете говорить медленнее?"
+    },
+    {
+      "expression": "What does … mean?",
+      "meaning": "ask about a new word",
+      "example": "What does \"delicious\" mean?",
+      "az": "… nə deməkdir?",
+      "tr": "… ne demek?",
+      "ru": "Что значит …?"
+    },
+    {
+      "expression": "Do you mean…?",
+      "meaning": "check that you understood",
+      "example": "Meet me at the usual place. — Do you mean the café?",
+      "az": "…demək istəyirsiniz?",
+      "tr": "…mı demek istiyorsunuz?",
+      "ru": "Вы имеете в виду…?",
+      "highlight": "Do you mean"
+    }
+  ],
+  "cta_title": "Asking again is normal.",
+  "cta_text": "PELIRU is your AI speaking companion. Practise real conversations, and ask as many times as you need.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}

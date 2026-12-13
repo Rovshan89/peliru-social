@@ -1,0 +1,36 @@
+{
+  "kicker": "Speaking helper",
+  "voice": "nova",
+  "cards": [
+    {
+      "text": "Want to correct something? Say **Actually…**",
+      "mood": "thinking",
+      "say": "Want to correct something when you speak? Say: actually."
+    },
+    {
+      "text": "**Actually** = the true fact is…",
+      "sub": "əslində · aslında · на самом деле",
+      "say": "Actually means: the true fact is."
+    },
+    {
+      "text": "**Actually,** I'm a teacher.",
+      "sub": "Q: “Are you a student?”",
+      "say": "Are you a student? Actually, I'm a teacher."
+    },
+    {
+      "text": "I thought it was hard. **Actually,** it's easy!",
+      "sub": "Say something surprising.",
+      "say": "I thought it was hard. Actually, it's easy!"
+    },
+    {
+      "text": "Careful: **actually** is not “now”.",
+      "sub": "For “now”, say now or currently.",
+      "style": "teal",
+      "say": "Careful: actually does not mean now. For now, say now, or currently."
+    }
+  ],
+  "cta_title": "Practise it in a real conversation.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play",
+  "cta_say": "Practise it in a real conversation with PELIRU. Coming soon on Google Play."
+}
