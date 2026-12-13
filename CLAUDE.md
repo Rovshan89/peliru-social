@@ -101,6 +101,8 @@ Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
      files in the repo), saves them as post folders and adds them to `backlog` with `"source": "rovshan"`.
      The producer schedules the oldest two `rovshan` items into Mon and Sat. If fewer than two are ready,
      fill the gap with the usual reel and tell Rovshan which slot is waiting for his video.
+   - Items already in the queue for next week (e.g. Rovshan's videos added as `pending`) stay: plan the
+     other days around them and include them in the preview for approval.
 3. Make each post (spec + caption → render → look at the output: stills, slides). Fix anything that
    looks wrong (text overflow, spacing, highlights).
 4. Add the items to `posts/queue.json` with `status: "pending"`. Commit + push.
