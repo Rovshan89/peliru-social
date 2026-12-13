@@ -129,13 +129,13 @@
     {
       "date": "2026-12-26",
       "type": "reel",
-      "folder": "posts/2026-12-w4-actually",
-      "status": "approved",
-      "youtube_title": "How to use \"Actually\" in English: correct someone politely #shorts",
+      "folder": "posts/2026-12-w4-greetings",
+      "status": "pending",
+      "source": "rovshan",
+      "youtube_title": "Yo, what's up, bro? 😅 5 English greetings for different situations #shorts",
       "instagram_media_id": null,
       "youtube_video_id": null,
-      "posted_at": null,
-      "note": "Rovshan's 'safe place for mistakes' video replaces this reel when it is ready (agreed 14 Dec); Actually then goes back to the backlog."
+      "posted_at": null
     },
     {
       "date": "2026-12-28",
@@ -151,6 +151,16 @@
     }
   ],
   "backlog": [
+    {
+      "date": null,
+      "type": "reel",
+      "folder": "posts/2026-12-w4-actually",
+      "status": null,
+      "youtube_title": "How to use \"Actually\" in English: correct someone politely #shorts",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
     {
       "type": "reel",
       "folder": "posts/2026-12-w2-mistake-badly",
