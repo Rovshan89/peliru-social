@@ -76,7 +76,10 @@
       "status": "approved",
       "instagram_media_id": null,
       "youtube_video_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "collaborators": [
+        "efeacademies"
+      ]
     },
     {
       "date": "2026-12-19",

@@ -56,7 +56,7 @@ every post says "Coming soon on Google Play" until Rovshan says the app is publi
 ## Queue: `posts/queue.json` (+ `backlog`: ready posts not scheduled yet; use them before making new ones)
 Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
 (`pending` → `approved` → `posted`, or `failed` with `error`), `youtube_title` for reels,
-`instagram_media_id`, `youtube_video_id`, `posted_at`.
+`instagram_media_id`, `youtube_video_id`, `posted_at`, optional `collaborators` (carousels only).
 
 ## Procedure A — Daily publisher (runs every day ~19:51 Istanbul, so posts go live around 20:00)
 1. `git pull`. Read `posts/queue.json`. Find items with `date` = today (Europe/Istanbul).
@@ -66,6 +66,9 @@ Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
    - `python3 tools/media_urls.py <folder>`.
    - Carousel → `execute_action` instagram `create_carousel_post` with `image_urls` = slides (in order)
      and `caption`.
+     If the queue item has `collaborators` (Instagram usernames, Rovshan's choice), pass them as
+     `collaborators`: the accounts get an invite to co-author the post (Collab). Reels cannot take
+     collaborators through Windsor; for a reel, ignore the field and tell Rovshan.
    - Reel → instagram `create_video_post` with `video_url`, `caption`, `cover_url` = cover,
      `share_to_feed: true`. Then youtube `upload_video` with the same `video_url`,
      `title` = `youtube_title`, `description` = caption, `made_for_kids: false`,
