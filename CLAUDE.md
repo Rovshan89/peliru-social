@@ -58,7 +58,7 @@ Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
 (`pending` → `approved` → `posted`, or `failed` with `error`), `youtube_title` for reels,
 `instagram_media_id`, `youtube_video_id`, `posted_at`.
 
-## Procedure A — Daily publisher (runs every day ~20:43 Istanbul)
+## Procedure A — Daily publisher (runs every day ~19:51 Istanbul, so posts go live around 20:00)
 1. `git pull`. Read `posts/queue.json`. Find items with `date` = today (Europe/Istanbul).
 2. If an item for today is `pending`: do not post. Send Rovshan a push/message: today's post is
    waiting for approval (name it).
