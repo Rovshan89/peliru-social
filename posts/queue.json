@@ -73,14 +73,14 @@
       "date": "2026-12-17",
       "type": "carousel",
       "folder": "posts/2026-12-w2-know-but-speak",
-      "status": "failed",
-      "instagram_media_id": null,
+      "status": "posted",
+      "instagram_media_id": "18119050250135105",
       "youtube_video_id": null,
-      "posted_at": null,
+      "posted_at": "2026-12-17T16:59:27Z",
       "collaborators": [
         "efeacademies"
       ],
-      "error": "2026-12-17 19:5x Istanbul: Instagram could not fetch slide-04.jpg from jsDelivr (pinned @ad6692c) ('Media file could not be retrieved from this URI'); failed twice, 1 min apart. Nothing was published."
+      "collaborators_dropped": "Posted without the @efeacademies Collab at Rovshan's request after two failed attempts (slide-04 fetch error)."
     },
     {
       "date": "2026-12-19",
