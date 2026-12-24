@@ -144,21 +144,21 @@
       "instagram_media_id": null,
       "youtube_video_id": null,
       "posted_at": null
-    },
+    }
+  ],
+  "backlog": [
     {
-      "date": "2026-12-28",
+      "date": null,
       "type": "reel",
       "folder": "posts/2026-12-w4-four-ways",
-      "status": "pending",
+      "status": null,
       "source": "rovshan",
       "youtube_title": "4 ways to practise English speaking at home #shorts",
       "instagram_media_id": null,
       "youtube_video_id": null,
       "posted_at": null,
-      "note": "Shows the V2 feedback screen: post only after the V2 app update is live (check with Rovshan at the 27 Dec approval)."
-    }
-  ],
-  "backlog": [
+      "note": "On hold (Rovshan, 25 Dec): shows the V2 feedback screen. Schedule only after Rovshan says the app update is live."
+    },
     {
       "date": null,
       "type": "reel",
