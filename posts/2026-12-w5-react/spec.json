@@ -1,0 +1,52 @@
+{
+  "kicker": "Speaking helpers",
+  "title": "React like a real conversation!",
+  "subtitle": "5 useful phrases, with Azerbaijani, Turkish and Russian translations",
+  "items": [
+    {
+      "expression": "Really?",
+      "meaning": "show surprise or interest",
+      "example": "I passed my driving test! — Really? Well done!",
+      "az": "Doğrudan?",
+      "tr": "Gerçekten mi?",
+      "ru": "Правда?"
+    },
+    {
+      "expression": "No way!",
+      "meaning": "big surprise (informal)",
+      "example": "I met a famous singer today! — No way!",
+      "az": "Ola bilməz!",
+      "tr": "Yok artık!",
+      "ru": "Не может быть!"
+    },
+    {
+      "expression": "That sounds great!",
+      "meaning": "react to good news or a plan",
+      "example": "We're going to the sea this weekend. — That sounds great!",
+      "az": "Çox gözəl səslənir!",
+      "tr": "Kulağa harika geliyor!",
+      "ru": "Звучит здорово!"
+    },
+    {
+      "expression": "Oh no! I'm sorry to hear that.",
+      "meaning": "react to bad news",
+      "example": "I lost my phone. — Oh no! I'm sorry to hear that.",
+      "az": "Vay! Buna təəssüf edirəm.",
+      "tr": "Olamaz! Buna üzüldüm.",
+      "ru": "Ой, нет! Мне очень жаль.",
+      "highlight": "sorry to hear that"
+    },
+    {
+      "expression": "Me too!",
+      "meaning": "you feel the same",
+      "example": "I love winter. — Me too!",
+      "az": "Mən də!",
+      "tr": "Ben de!",
+      "ru": "Я тоже!"
+    }
+  ],
+  "cta_title": "Don't just listen. React!",
+  "cta_text": "PELIRU is your AI speaking companion. Practise real conversations and use these phrases while you talk.",
+  "cta_button": "Practise speaking with PELIRU",
+  "cta_note": "Coming soon on Google Play"
+}
