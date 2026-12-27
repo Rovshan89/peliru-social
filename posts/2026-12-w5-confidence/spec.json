@@ -2,19 +2,39 @@
   "kicker": "Why PELIRU",
   "voice": "nova",
   "cards": [
-    {"text": "Waiting to feel **confident** before you speak English?", "mood": "thinking",
-     "say": "Are you waiting to feel confident before you speak English?"},
-    {"text": "Confidence doesn't come first.", "sub": "It comes from speaking.",
-     "say": "Confidence doesn't come first. It comes from speaking."},
-    {"text": "Speak a little. **Make mistakes.** Try again.",
-     "say": "Speak a little. Make mistakes. Try again."},
-    {"text": "Every time, it feels a little **easier.**", "mood": "happy",
-     "say": "Every time, it feels a little easier."},
-    {"text": "Don't wait to be confident. **Speak to build confidence.**", "style": "teal",
-     "say": "Don't wait to be confident. Speak to build confidence."}
+    {
+      "text": "Waiting to feel **confident** before you speak English?",
+      "mood": "thinking",
+      "say": "Are you waiting to feel confident before you speak English?",
+      "seconds": 3.4
+    },
+    {
+      "text": "Confidence doesn't come first.",
+      "sub": "It comes from speaking.",
+      "say": "Confidence doesn't come first. It comes from speaking.",
+      "seconds": 3.2
+    },
+    {
+      "text": "Speak a little. **Make mistakes.** Try again.",
+      "say": "Speak a little. Make mistakes. Try again.",
+      "seconds": 3.0
+    },
+    {
+      "text": "Every time, it feels a little **easier.**",
+      "mood": "happy",
+      "say": "Every time, it feels a little easier.",
+      "seconds": 3.0
+    },
+    {
+      "text": "Don't wait to be confident. **Speak to build confidence.**",
+      "style": "teal",
+      "say": "Don't wait to be confident. Speak to build confidence.",
+      "seconds": 3.6
+    }
   ],
   "cta_title": "Speak more. Fear less.",
   "cta_button": "Practise speaking with PELIRU",
   "cta_note": "Coming soon on Google Play",
-  "cta_say": "Speak more. Fear less. Practise speaking with PELIRU. Coming soon on Google Play."
+  "cta_say": "Speak more. Fear less. Practise speaking with PELIRU. Coming soon on Google Play.",
+  "cta_seconds": 3.2
 }

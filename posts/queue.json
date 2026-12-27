@@ -145,6 +145,56 @@
       "youtube_video_id": "01sBkKrlfjo",
       "posted_at": "2026-12-26T16:53:15Z",
       "instagram_permalink": "https://www.instagram.com/reel/Dha0z8rqj2r/"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "reel",
+      "folder": "posts/2026-12-w5-confidence",
+      "status": "pending",
+      "youtube_title": "Waiting to feel confident before you speak English? Speak to build confidence #shorts",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null,
+      "note": "Rovshan video slot: none ready, so this voice reel fills it (rendered with music, no voice key)."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "carousel",
+      "folder": "posts/2026-12-w5-react",
+      "status": "pending",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
+    {
+      "date": "2026-12-30",
+      "type": "reel",
+      "folder": "posts/2026-12-w2-mistake-badly",
+      "status": "pending",
+      "youtube_title": "Common English mistake: \"She sings bad\" → \"She sings badly\" #shorts",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
+    {
+      "date": "2026-12-31",
+      "type": "carousel",
+      "folder": "posts/2026-12-w2-health-phrases",
+      "status": "pending",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "type": "reel",
+      "folder": "posts/2026-12-w4-actually",
+      "status": "pending",
+      "youtube_title": "How to use \"Actually\" in English: correct someone politely #shorts",
+      "instagram_media_id": null,
+      "youtube_video_id": null,
+      "posted_at": null,
+      "note": "Rovshan video slot: none ready, so the Actually reel from the backlog fills it."
     }
   ],
   "backlog": [
@@ -161,27 +211,8 @@
       "note": "On hold (Rovshan, 25 Dec): shows the V2 feedback screen. Schedule only after Rovshan says the app update is live."
     },
     {
-      "date": null,
-      "type": "reel",
-      "folder": "posts/2026-12-w4-actually",
-      "status": null,
-      "youtube_title": "How to use \"Actually\" in English: correct someone politely #shorts",
-      "instagram_media_id": null,
-      "youtube_video_id": null,
-      "posted_at": null
-    },
-    {
-      "type": "reel",
-      "folder": "posts/2026-12-w2-mistake-badly",
-      "youtube_title": "Common English mistake: \"She sings bad\" → \"She sings badly\" #shorts"
-    },
-    {
       "type": "carousel",
       "folder": "posts/2026-12-w3-practice-works"
-    },
-    {
-      "type": "carousel",
-      "folder": "posts/2026-12-w2-health-phrases"
     }
   ],
   "backlog_note": "Ready posts not scheduled yet. The weekly producer may schedule them instead of making new ones."
