@@ -170,12 +170,14 @@
       "date": "2026-12-30",
       "type": "reel",
       "folder": "posts/2026-12-w2-mistake-badly",
-      "status": "failed",
+      "status": "posted",
       "youtube_title": "Common English mistake: \"She sings bad\" → \"She sings badly\" #shorts",
-      "instagram_media_id": null,
+      "instagram_media_id": "18140549458860947",
       "youtube_video_id": null,
-      "posted_at": null,
-      "error": "Instagram create_video_post: container status ERROR (could not process the video), twice on 2026-12-30 ~16:53Z with jsDelivr URLs @3109ccc. Not sent to YouTube."
+      "posted_at": "2026-12-30T21:31:00+03:00",
+      "instagram_permalink": "https://www.instagram.com/reel/DhlSyI1hbFk/",
+      "youtube_todo": "YouTube upload refused 30 Dec: Windsor free plan allows 1 YouTube upload a day (resets midnight Pacific). Next daily run: upload this reel to YouTube (31 Dec is a carousel day, so the quota is free).",
+      "error_history": "Instagram create_video_post: container status ERROR (could not process the video), twice on 2026-12-30 ~16:53Z with jsDelivr URLs @3109ccc. Not sent to YouTube."
     },
     {
       "date": "2026-12-31",
