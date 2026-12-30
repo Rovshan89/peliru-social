@@ -170,11 +170,12 @@
       "date": "2026-12-30",
       "type": "reel",
       "folder": "posts/2026-12-w2-mistake-badly",
-      "status": "approved",
+      "status": "failed",
       "youtube_title": "Common English mistake: \"She sings bad\" → \"She sings badly\" #shorts",
       "instagram_media_id": null,
       "youtube_video_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "error": "Instagram create_video_post: container status ERROR (could not process the video), twice on 2026-12-30 ~16:53Z with jsDelivr URLs @3109ccc. Not sent to YouTube."
     },
     {
       "date": "2026-12-31",
