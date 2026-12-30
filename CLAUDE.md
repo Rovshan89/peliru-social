@@ -74,7 +74,14 @@ Each item: `date` (Istanbul), `type` (`carousel` | `reel`), `folder`, `status`
      `title` = `youtube_title`, `description` = caption, `made_for_kids: false`,
      `privacy_status: "public"`, tags from the hashtags (without #), `category_id: "27"` (Education).
    - Write the returned ids, `posted_at`, `status: "posted"` to the queue; commit + push.
-   - If an action fails: retry once; still failing → `status: "failed"` + `error`, tell Rovshan.
+   - If an action fails: retry once. If it fails again with a media fetch or processing error
+     ("could not be fetched from this URI", container status ERROR, "could not process the video"),
+     Instagram usually could not download the file from jsDelivr: commit + push something small (e.g. a
+     note in the queue item), run `media_urls.py` again for URLs pinned to the new commit, and retry once
+     more with them (Rovshan's rule, 30 Dec). Still failing → `status: "failed"` + `error`, tell Rovshan.
+   - YouTube via Windsor (free plan): 1 upload a day, resets at midnight Pacific (11:00 Istanbul). If the
+     upload is refused for the quota, keep the item `posted` (Instagram), add `youtube_todo`, and upload it
+     on the next day without a reel. Each daily run first uploads any open `youtube_todo` if the quota allows.
 4. Comments report: Windsor `get_data` instagram fields `media_id, comment_id, comment_text,
    comment_username, comment_timestamp` (last 3 days); YouTube comments similarly (call `get_fields`
    youtube first). **Direct messages cannot be read** (Instagram refuses Windsor's DM access, checked
