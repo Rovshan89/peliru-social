@@ -71,9 +71,10 @@ motivation 10%, direct promotion 10%. Adjust by results (saves and shares = usef
 watch time = awareness).
 
 ## Guardrails (always)
-- **Only features that are live.** Today (closed test): speaking and chatting practice, feedback with
-  explanations in AZ/TR/RU, exercises from your mistakes. NOT yet: vocabulary warm-up, My words,
-  360 expressions, Learned words, long-term progress tracking. Say "Coming soon on Google Play".
+- **Only features that are live.** Live on Google Play since 31 Dec 2026 (build 28): speaking and
+  chatting practice, feedback with explanations in AZ/TR/RU, exercises from your mistakes, vocabulary
+  warm-up before a topic, My words (with PDF), Word of the day, daily reminders. NOT yet: Learned words,
+  long-term progress tracking. Say "Now on Google Play".
 - No promises of fluency by a date, guaranteed results, fixed talking-time ratios, or "only PELIRU"
   claims. Never imply the AI replaces human teachers. No 24/7 human support claims.
 - App screens and examples: staged or anonymised; label demos as examples. Never a real learner's

@@ -2,8 +2,10 @@
 
 This repository holds the posts for PELIRU's Instagram (@peliruapp) and YouTube channel (PELIRUAPP),
 the tools that make them, and the posting queue. PELIRU is an AI English speaking tutor for A1–A2
-learners (Azerbaijani, Turkish, Russian speakers), built by Rovshan. The app is in closed testing:
-every post says "Coming soon on Google Play" until Rovshan says the app is public.
+learners (Azerbaijani, Turkish, Russian speakers), built by Rovshan. **The app is public on Google Play
+since 31 Dec 2026** (https://play.google.com/store/apps/details?id=com.rovshan89.peliru): every post says
+"Now on Google Play" (end card) and the caption says: Now on Google Play: search “PELIRU English AI Tutor”
+(link in bio). The YouTube description may carry the full link.
 
 ## Rovshan's rules (never break these)
 1. **Nothing is posted without approval.** Only queue items with `"status": "approved"` are posted.

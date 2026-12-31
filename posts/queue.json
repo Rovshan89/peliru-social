@@ -211,7 +211,8 @@
       "instagram_media_id": null,
       "youtube_video_id": null,
       "posted_at": null,
-      "note": "On hold (Rovshan, 25 Dec): shows the V2 feedback screen. Schedule only after Rovshan says the app update is live."
+      "note": "On hold (Rovshan, 25 Dec): shows the V2 feedback screen. Schedule only after Rovshan says the app update is live.",
+      "todo": "End card of the video still says \"Coming soon on Google Play\": replace it with \"Now on Google Play\" before scheduling (caption already updated 31 Dec)."
     },
     {
       "type": "carousel",
